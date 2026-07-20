@@ -1,0 +1,14 @@
+{
+  "name": "framework-consultant",
+  "owner": {
+    "name": "sibucho86"
+  },
+  "description": "万能フレームワーク相談エージェント framework-consultant の配布マーケットプレイス",
+  "plugins": [
+    {
+      "name": "framework-consultant",
+      "source": "./",
+      "description": "87種の思考フレームワークを横断選定・適用・統合して新しい視点を返す相談エージェント"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "framework-consultant",
+  "displayName": "Framework Consultant",
+  "version": "1.0.1",
+  "description": "87種の思考フレームワーク（SWOT・TRIZ・ジョブ理論・なぜなぜ分析等）を横断選定・適用・統合し、フレームワーク間の食い違いから「新しい視点」を返す万能相談エージェント",
+  "author": {
+    "name": "sibucho86"
+  },
+  "repository": "https://github.com/sibucho86/framework-consultant",
+  "license": "MIT",
+  "keywords": ["framework", "consulting", "brainstorming", "strategy", "swot", "triz", "japanese"]
+}
